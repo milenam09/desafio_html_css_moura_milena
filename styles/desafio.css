@@ -1,0 +1,69 @@
+body{
+    background-color: var(--cor--lilas-claro);
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+ }
+
+main>div {
+    /*background-color: blueviolet;*/
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /*justify-content: space-between;*/
+    gap: 15px;
+}
+
+
+.quadrado-form{
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.formulario-cadastro>input{
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+
+}
+
+
+.butao-calculo{
+    border-radius: 5px;
+    width: 100%;
+    height: 30px;
+    background-color: var(--cor--lilas-escuro)
+    
+
+}
+
+select{
+    background-color: #ffffff;
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    gap: 12px;
+    align-items: center;
+}
+
+.campo-form{
+    gap: 15px;
+}
+
+
+p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+

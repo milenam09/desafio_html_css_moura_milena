@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+@font-face {
+    font-family: "Shadows Into Light", cursive;
+    src: url(../desafio_html_css_moura_milena/Shadows_Into_Light.zip),        
+}
+
+
+:root{
+    --cor--lilas-escuro: #673AB7;
+    --cor--lilas-claro: #9575CD;
+    --cor--branca:#ffff;
+ }
+
+.campo-form{
+    gap: 15px;
+}
